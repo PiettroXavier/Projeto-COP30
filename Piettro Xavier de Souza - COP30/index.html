@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InfoCOP30</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top bg-body-tertiary">
+  <div class="container-fluid">
+    <a href="index.html" class="navbar-brand" ><img src="img/LogoCOP30.webp" style="width: 100px;  margin-right: -20px;" alt="Logo-COP30"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">O QUE É A COP30?</a>
+        </li>
+         <li class="nav-item">
+        <li class="nav-item">
+          <a class="nav-link active">|</a>
+        </li>
+          <a class="nav-link active" aria-current="page" href="#pais-sede">O PAÍS-SEDE</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active">|</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#representantes">PRINCIPAIS REPRESENTANTES</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active">|</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#discussoes">PRINCIPAIS PONTOS ABORDADOS</a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- From Uiverse.io by Galahhad --> 
+<div class="theme-popup">
+    <input type="radio" name="theme" id="light" checked="">
+    <input type="radio" name="theme" id="dark">
+    <input type="checkbox" id="checkbox">
+  <label for="checkbox" class="theme-popup__button">
+    <span class="theme-popup__icons">
+      <svg class="default" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M7.5 2.52267C6.13332 2.64713 4.86254 3.27802 3.9372 4.29146C3.01186 5.3049 2.49882 6.62766 2.49882 8C2.49882 9.37234 3.01186 10.6951 3.9372 11.7085C4.86254 12.722 6.13332 13.3529 7.5 13.4773V2.52267ZM1.5 8C1.5 4.41 4.41 1.5 8 1.5C11.59 1.5 14.5 4.41 14.5 8C14.5 11.59 11.59 14.5 8 14.5C4.41 14.5 1.5 11.59 1.5 8Z" fill="currentColor"></path>
+      </svg>
+      <svg class="sun" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+        <g clip-path="url(#clip0_78_63)">
+          <path d="M7.99998 3.99256C5.79024 3.99256 3.99254 5.79061 3.99254 8.00035C3.99254 10.2101 5.79024 12.0081 7.99998 12.0081C10.2094 12.0081 12.0074 10.2105 12.0074 8.00035C12.0074 5.79026 10.2094 3.99256 7.99998 3.99256ZM7.99998 2.81453C7.79266 2.81453 7.59383 2.73219 7.4472 2.58563C7.30057 2.43907 7.21814 2.24027 7.21805 2.03295V0.781931C7.21805 0.57455 7.30043 0.375663 7.44707 0.229022C7.59371 0.0823818 7.7926 0 7.99998 0C8.20736 0 8.40625 0.0823818 8.55289 0.229022C8.69953 0.375663 8.78191 0.57455 8.78191 0.781931V2.03295C8.78182 2.24027 8.6994 2.43907 8.55276 2.58563C8.40613 2.73219 8.2073 2.81453 7.99998 2.81453ZM7.99998 13.1851C7.8973 13.1851 7.79562 13.2053 7.70075 13.2446C7.60588 13.2839 7.51968 13.3415 7.44707 13.4141C7.37446 13.4868 7.31687 13.573 7.27757 13.6678C7.23828 13.7627 7.21805 13.8644 7.21805 13.9671V15.2177C7.21805 15.4251 7.30043 15.624 7.44707 15.7706C7.59371 15.9173 7.7926 15.9996 7.99998 15.9996C8.20736 15.9996 8.40625 15.9173 8.55289 15.7706C8.69953 15.624 8.78191 15.4251 8.78191 15.2177V13.9671C8.78182 13.7597 8.69941 13.5609 8.55279 13.4142C8.40617 13.2676 8.20733 13.1852 7.99998 13.1851ZM11.6662 4.33339C11.5197 4.18671 11.4374 3.98785 11.4374 3.78051C11.4374 3.57318 11.5197 3.37432 11.6662 3.22764L12.5509 2.34296C12.6232 2.26911 12.7095 2.21033 12.8047 2.17003C12.8999 2.12972 13.0021 2.1087 13.1055 2.10816C13.2088 2.10762 13.3113 2.12758 13.4069 2.16689C13.5025 2.2062 13.5894 2.26408 13.6625 2.33717C13.7356 2.41026 13.7934 2.49712 13.8327 2.59273C13.872 2.68833 13.892 2.79078 13.8915 2.89415C13.8909 2.99752 13.8699 3.09976 13.8296 3.19494C13.7893 3.29013 13.7305 3.37639 13.6567 3.44872L12.772 4.33339C12.6254 4.48001 12.4265 4.56238 12.2191 4.56238C12.0117 4.56238 11.8129 4.48001 11.6662 4.33339ZM4.33337 11.667C4.26081 11.5943 4.17463 11.5366 4.07976 11.4973C3.98489 11.4579 3.8832 11.4377 3.78049 11.4377C3.67779 11.4377 3.5761 11.4579 3.48123 11.4973C3.38636 11.5366 3.30018 11.5943 3.22762 11.667L2.34294 12.5513C2.19882 12.6984 2.11858 12.8965 2.11966 13.1025C2.12073 13.3084 2.20303 13.5057 2.34867 13.6513C2.49431 13.797 2.69154 13.8793 2.8975 13.8803C3.10347 13.8814 3.30154 13.8012 3.4487 13.657L4.33337 12.772C4.40599 12.6995 4.46361 12.6134 4.50291 12.5186C4.54222 12.4237 4.56245 12.3221 4.56245 12.2195C4.56245 12.1169 4.54222 12.0152 4.50291 11.9204C4.46361 11.8256 4.40599 11.7395 4.33337 11.667ZM13.1851 8C13.1851 7.56811 13.5351 7.21807 13.967 7.21807H15.218C15.3221 7.21585 15.4256 7.23444 15.5224 7.27273C15.6191 7.31102 15.7073 7.36825 15.7817 7.44106C15.8561 7.51387 15.9152 7.6008 15.9555 7.69675C15.9958 7.7927 16.0166 7.89574 16.0166 7.99982C16.0166 8.10391 15.9958 8.20695 15.9555 8.3029C15.9152 8.39884 15.8561 8.48577 15.7817 8.55859C15.7073 8.6314 15.6191 8.68863 15.5224 8.72692C15.4256 8.76521 15.3221 8.78379 15.218 8.78158H13.967C13.8644 8.78162 13.7627 8.76144 13.6678 8.72218C13.573 8.68293 13.4868 8.62536 13.4141 8.55278C13.3415 8.4802 13.2839 8.39403 13.2446 8.29918C13.2053 8.20433 13.1851 8.10267 13.1851 8ZM2.81451 8C2.81451 7.89732 2.79428 7.79564 2.75499 7.70077C2.71569 7.6059 2.65809 7.5197 2.58548 7.44709C2.51288 7.37448 2.42668 7.31689 2.33181 7.27759C2.23694 7.23829 2.13526 7.21807 2.03258 7.21807H0.781912C0.67785 7.21585 0.574393 7.23444 0.477607 7.27273C0.380821 7.31102 0.292654 7.36825 0.218276 7.44106C0.143897 7.51387 0.0848039 7.6008 0.044461 7.69675C0.00411808 7.7927 -0.0166626 7.89574 -0.0166626 7.99982C-0.0166626 8.10391 0.00411808 8.20695 0.044461 8.3029C0.0848039 8.39884 0.143897 8.48577 0.218276 8.55859C0.292654 8.6314 0.380821 8.68863 0.477607 8.72692C0.574393 8.76521 0.67785 8.78379 0.781912 8.78158H2.03293C2.24022 8.78158 2.43901 8.69923 2.58559 8.55266C2.73216 8.40608 2.81451 8.20729 2.81451 8ZM11.6662 11.667C11.8129 11.5204 12.0118 11.4381 12.2191 11.4381C12.4264 11.4381 12.6253 11.5204 12.772 11.667L13.6567 12.5516C13.8033 12.6983 13.8856 12.8971 13.8856 13.1045C13.8855 13.3118 13.8031 13.5106 13.6565 13.6572C13.5839 13.7298 13.4977 13.7874 13.4028 13.8266C13.308 13.8659 13.2063 13.8861 13.1037 13.8861C12.8963 13.8861 12.6975 13.8037 12.5509 13.657L11.6662 12.7724C11.5936 12.6998 11.536 12.6137 11.4967 12.5188C11.4574 12.424 11.4371 12.3223 11.4371 12.2197C11.4371 12.117 11.4574 12.0153 11.4967 11.9205C11.536 11.8257 11.5936 11.7395 11.6662 11.667ZM4.33337 4.33339C4.48 4.18675 4.56237 3.98788 4.56237 3.78051C4.56237 3.57315 4.48 3.37427 4.33337 3.22764L3.4487 2.34331C3.3011 2.20166 3.10386 2.12349 2.89929 2.12558C2.69473 2.12766 2.49913 2.20983 2.35445 2.35447C2.20976 2.4991 2.12753 2.69468 2.12538 2.89924C2.12323 3.10381 2.20133 3.30107 2.34294 3.44872L3.22762 4.33339C3.30018 4.40608 3.38636 4.46374 3.48123 4.50308C3.5761 4.54243 3.67779 4.56268 3.78049 4.56268C3.8832 4.56268 3.98489 4.54243 4.07976 4.50308C4.17463 4.46374 4.26081 4.40608 4.33337 4.33339Z" fill="currentColor"></path>
+        </g>
+        <defs>
+          <clipPath>
+            <rect width="16" height="16" fill="currentColor"></rect>
+          </clipPath>
+        </defs>
+      </svg>
+      <svg class="moon" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g clip-path="url(#clip0_78_60)">
+          <path d="M7.24135 14C10.1123 13.9981 12.6803 12.2445 13.7367 9.59537C13.7953 9.44832 13.727 9.39266 13.5866 9.46575C12.7818 9.88471 11.888 10.1036 10.9806 10.104C7.86082 10.1042 5.33169 7.57506 5.33188 4.45524C5.3323 3.64636 5.50645 2.84701 5.84254 2.11127C6.17863 1.37552 6.66883 0.720544 7.27996 0.190644C7.42672 0.0486062 7.38444 -0.0171645 7.09498 0.00382823C3.42058 0.029058 0.24231 3.13569 0.24231 7.00113C0.24231 10.8666 3.3758 14.0002 7.24135 14Z" fill="currentColor"></path>
+        </g>
+        <defs>
+          <clipPath>
+            <rect width="14" height="14" fill="currentColor"></rect>
+          </clipPath>
+        </defs>
+      </svg>
+    </span>
+    Theme
+  </label>
+  <div class="theme-popup__list-container">
+    <ul class="theme-popup__list">
+      <li>
+        <label for="light">
+          <span class="theme-popup__icons">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <g clip-path="url(#clip0_78_63)">
+                <path d="M7.99998 3.99256C5.79024 3.99256 3.99254 5.79061 3.99254 8.00035C3.99254 10.2101 5.79024 12.0081 7.99998 12.0081C10.2094 12.0081 12.0074 10.2105 12.0074 8.00035C12.0074 5.79026 10.2094 3.99256 7.99998 3.99256ZM7.99998 2.81453C7.79266 2.81453 7.59383 2.73219 7.4472 2.58563C7.30057 2.43907 7.21814 2.24027 7.21805 2.03295V0.781931C7.21805 0.57455 7.30043 0.375663 7.44707 0.229022C7.59371 0.0823818 7.7926 0 7.99998 0C8.20736 0 8.40625 0.0823818 8.55289 0.229022C8.69953 0.375663 8.78191 0.57455 8.78191 0.781931V2.03295C8.78182 2.24027 8.6994 2.43907 8.55276 2.58563C8.40613 2.73219 8.2073 2.81453 7.99998 2.81453ZM7.99998 13.1851C7.8973 13.1851 7.79562 13.2053 7.70075 13.2446C7.60588 13.2839 7.51968 13.3415 7.44707 13.4141C7.37446 13.4868 7.31687 13.573 7.27757 13.6678C7.23828 13.7627 7.21805 13.8644 7.21805 13.9671V15.2177C7.21805 15.4251 7.30043 15.624 7.44707 15.7706C7.59371 15.9173 7.7926 15.9996 7.99998 15.9996C8.20736 15.9996 8.40625 15.9173 8.55289 15.7706C8.69953 15.624 8.78191 15.4251 8.78191 15.2177V13.9671C8.78182 13.7597 8.69941 13.5609 8.55279 13.4142C8.40617 13.2676 8.20733 13.1852 7.99998 13.1851ZM11.6662 4.33339C11.5197 4.18671 11.4374 3.98785 11.4374 3.78051C11.4374 3.57318 11.5197 3.37432 11.6662 3.22764L12.5509 2.34296C12.6232 2.26911 12.7095 2.21033 12.8047 2.17003C12.8999 2.12972 13.0021 2.1087 13.1055 2.10816C13.2088 2.10762 13.3113 2.12758 13.4069 2.16689C13.5025 2.2062 13.5894 2.26408 13.6625 2.33717C13.7356 2.41026 13.7934 2.49712 13.8327 2.59273C13.872 2.68833 13.892 2.79078 13.8915 2.89415C13.8909 2.99752 13.8699 3.09976 13.8296 3.19494C13.7893 3.29013 13.7305 3.37639 13.6567 3.44872L12.772 4.33339C12.6254 4.48001 12.4265 4.56238 12.2191 4.56238C12.0117 4.56238 11.8129 4.48001 11.6662 4.33339ZM4.33337 11.667C4.26081 11.5943 4.17463 11.5366 4.07976 11.4973C3.98489 11.4579 3.8832 11.4377 3.78049 11.4377C3.67779 11.4377 3.5761 11.4579 3.48123 11.4973C3.38636 11.5366 3.30018 11.5943 3.22762 11.667L2.34294 12.5513C2.19882 12.6984 2.11858 12.8965 2.11966 13.1025C2.12073 13.3084 2.20303 13.5057 2.34867 13.6513C2.49431 13.797 2.69154 13.8793 2.8975 13.8803C3.10347 13.8814 3.30154 13.8012 3.4487 13.657L4.33337 12.772C4.40599 12.6995 4.46361 12.6134 4.50291 12.5186C4.54222 12.4237 4.56245 12.3221 4.56245 12.2195C4.56245 12.1169 4.54222 12.0152 4.50291 11.9204C4.46361 11.8256 4.40599 11.7395 4.33337 11.667ZM13.1851 8C13.1851 7.56811 13.5351 7.21807 13.967 7.21807H15.218C15.3221 7.21585 15.4256 7.23444 15.5224 7.27273C15.6191 7.31102 15.7073 7.36825 15.7817 7.44106C15.8561 7.51387 15.9152 7.6008 15.9555 7.69675C15.9958 7.7927 16.0166 7.89574 16.0166 7.99982C16.0166 8.10391 15.9958 8.20695 15.9555 8.3029C15.9152 8.39884 15.8561 8.48577 15.7817 8.55859C15.7073 8.6314 15.6191 8.68863 15.5224 8.72692C15.4256 8.76521 15.3221 8.78379 15.218 8.78158H13.967C13.8644 8.78162 13.7627 8.76144 13.6678 8.72218C13.573 8.68293 13.4868 8.62536 13.4141 8.55278C13.3415 8.4802 13.2839 8.39403 13.2446 8.29918C13.2053 8.20433 13.1851 8.10267 13.1851 8ZM2.81451 8C2.81451 7.89732 2.79428 7.79564 2.75499 7.70077C2.71569 7.6059 2.65809 7.5197 2.58548 7.44709C2.51288 7.37448 2.42668 7.31689 2.33181 7.27759C2.23694 7.23829 2.13526 7.21807 2.03258 7.21807H0.781912C0.67785 7.21585 0.574393 7.23444 0.477607 7.27273C0.380821 7.31102 0.292654 7.36825 0.218276 7.44106C0.143897 7.51387 0.0848039 7.6008 0.044461 7.69675C0.00411808 7.7927 -0.0166626 7.89574 -0.0166626 7.99982C-0.0166626 8.10391 0.00411808 8.20695 0.044461 8.3029C0.0848039 8.39884 0.143897 8.48577 0.218276 8.55859C0.292654 8.6314 0.380821 8.68863 0.477607 8.72692C0.574393 8.76521 0.67785 8.78379 0.781912 8.78158H2.03293C2.24022 8.78158 2.43901 8.69923 2.58559 8.55266C2.73216 8.40608 2.81451 8.20729 2.81451 8ZM11.6662 11.667C11.8129 11.5204 12.0118 11.4381 12.2191 11.4381C12.4264 11.4381 12.6253 11.5204 12.772 11.667L13.6567 12.5516C13.8033 12.6983 13.8856 12.8971 13.8856 13.1045C13.8855 13.3118 13.8031 13.5106 13.6565 13.6572C13.5839 13.7298 13.4977 13.7874 13.4028 13.8266C13.308 13.8659 13.2063 13.8861 13.1037 13.8861C12.8963 13.8861 12.6975 13.8037 12.5509 13.657L11.6662 12.7724C11.5936 12.6998 11.536 12.6137 11.4967 12.5188C11.4574 12.424 11.4371 12.3223 11.4371 12.2197C11.4371 12.117 11.4574 12.0153 11.4967 11.9205C11.536 11.8257 11.5936 11.7395 11.6662 11.667ZM4.33337 4.33339C4.48 4.18675 4.56237 3.98788 4.56237 3.78051C4.56237 3.57315 4.48 3.37427 4.33337 3.22764L3.4487 2.34331C3.3011 2.20166 3.10386 2.12349 2.89929 2.12558C2.69473 2.12766 2.49913 2.20983 2.35445 2.35447C2.20976 2.4991 2.12753 2.69468 2.12538 2.89924C2.12323 3.10381 2.20133 3.30107 2.34294 3.44872L3.22762 4.33339C3.30018 4.40608 3.38636 4.46374 3.48123 4.50308C3.5761 4.54243 3.67779 4.56268 3.78049 4.56268C3.8832 4.56268 3.98489 4.54243 4.07976 4.50308C4.17463 4.46374 4.26081 4.40608 4.33337 4.33339Z" fill="currentColor"></path>
+              </g>
+              <defs>
+                <clipPath>
+                  <rect width="16" height="16" fill="currentColor"></rect>
+                </clipPath>
+              </defs>
+            </svg>
+          </span>
+          <span>
+            Light
+          </span>
+        </label>
+      </li>
+      <li>
+        <label for="dark">
+          <span class="theme-popup__icons">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <g clip-path="url(#clip0_78_60)">
+                <path d="M7.24135 14C10.1123 13.9981 12.6803 12.2445 13.7367 9.59537C13.7953 9.44832 13.727 9.39266 13.5866 9.46575C12.7818 9.88471 11.888 10.1036 10.9806 10.104C7.86082 10.1042 5.33169 7.57506 5.33188 4.45524C5.3323 3.64636 5.50645 2.84701 5.84254 2.11127C6.17863 1.37552 6.66883 0.720544 7.27996 0.190644C7.42672 0.0486062 7.38444 -0.0171645 7.09498 0.00382823C3.42058 0.029058 0.24231 3.13569 0.24231 7.00113C0.24231 10.8666 3.3758 14.0002 7.24135 14Z" fill="currentColor"></path>
+              </g>
+              <defs>
+                <clipPath>
+                  <rect width="14" height="14" fill="currentColor"></rect>
+                </clipPath>
+              </defs>
+            </svg>
+          </span>
+          <span>
+            Night
+          </span>
+        </label>
+      </li>
+    </ul>
+  </div>
+</div>
+  </div>
+</nav>
+
+<h1 style="margin-top: 10px; margin-bottom: 50px;">O QUE É A COP30?</h1>
+
+<div class="card">
+  <div class="card-body">
+    <h5 class="card-title">A 30ª Conferência das Partes</h5>
+    <br>
+    <p class="card-text">A Conferência das Partes (COP) é o principal fórum da Convenção-Quadro das Nações Unidas sobre Mudança do Clima (UNFCCC), reunindo anualmente os países signatários para discutir medidas de mitigação e adaptação às mudanças climáticas, avaliar metas de redução de emissões, promover financiamento climático e negociar políticas de conservação ambiental e justiça climática. A COP30, a 30ª edição do encontro, ocorrerá entre 10 e 21 de novembro de 2025 em Belém, no Brasil, e ganha relevância especial por se realizar na Amazônia, destacando a importância do bioma para a regulação climática global. Esta edição busca transformar compromissos internacionais em ações concretas, abordando transição energética, proteção de florestas e biodiversidade, inclusão de povos indígenas e comunidades tradicionais, e mobilização global para enfrentar a crise climática.</p>
+  </div>
+  <img src="img/COP30.png" class="card-img-bottom" alt="Logo-COP30">
+</div>
+
+<div id="pais-sede"></div>
+<h1 style="margin-top: 100px;">O PAÍS-SEDE</h1>
+
+ <div class="card mb-3" style=" place-self: center; margin-top: 90px;">
+  <img src="img/Brasil.jpg" class="card-img-top" alt="Brandeira-do-Brasil">
+  <div class="card-body">
+    <h5 class="card-title">República Federativa do Brasil (América do Sul)</h5>
+    <br>
+    <p class="card-text" style="text-align: justify;">
+      O Brasil é a maior nação da América do Sul, caracterizando-se por sua extensa diversidade geográfica, cultural e econômica. Detentor de vastos biomas, como a Amazônia, o Cerrado e a Mata Atlântica, o país possui relevante importância ambiental no cenário global. Sua sociedade é marcada pela pluralidade étnica e cultural, resultado de processos históricos complexos que contribuíram para a formação de uma identidade nacional singular. Além disso, o Brasil exerce papel significativo na política e na economia da região, destacando-se por seu potencial agrícola, energético e industrial.
+    </p>
+  </div>
+</div>
+
+  <div id="representantes"></div>
+  <h1 style="margin-top: 100px;" >PRINCIPAIS REPRESENTANTES</h1>
+
+  <div class="representantes">
+
+    <!-- From Uiverse.io by alexruix --> 
+<div class="cardrep">
+<div class="card-image">
+  <img src="img/LuizInacio.jpg" style="height: 454px;" alt="Presidente-brasileiro-Luiz-Inácio">
+</div>
+  <div class="card-description">
+    <p class="text-title">Luiz Inácio - Anfitrião (Brasil)</p>
+    <p class="text-body">Como chefe de Estado do país-sede, teve papel central na condução da COP30, articulando diálogos estratégicos e defendendo a proteção da Amazônia. Sua atuação destacou a urgência de fortalecer a governança climática e acelerar a transição energética em escala global.</p>
+  </div>
+</div>
+
+<div class="cardrep">
+<div class="card-image">
+  <img src="img/EmmanuelMacron.jpg" alt="Presidente-frânces-Emmanuel-Macron">
+</div>
+  <div class="card-description" Style="width: 350px;">
+    <p class="text-title">Emmanuel Macron (França)</p>
+    <p class="text-body">Representou a União Europeia como uma das vozes mais influentes, defendendo metas rigorosas de redução de emissões e avanços no financiamento climático. Reafirmando o compromisso europeu com políticas ambientais abrangentes e cooperação internacional estruturada.</p>
+  </div>
+</div>
+ 
+<div class="cardrep">
+<div class="card-image">
+  <img src="img/GabrielBoric.jpg" style="height: 454px;" alt="Predisente-chileno-Gabriel-Boric">
+</div>
+  <div class="card-description">
+    <p class="text-title">Gabriel Boric (Chile)</p>
+    <p class="text-body">Atuou como representante de destaque da América do Sul, enfatizando justiça climática, proteção ambiental e políticas sustentáveis na região. Seu discurso buscou integrar interesses latino-americanos às negociações globais de forma equilibrada e assertiva.</p>
+  </div>
+</div>
+
+<div class="cardrep">
+<div class="card-image">
+  <img src="img/GustavoPetro.jpg" Style="width: 350px;" alt="Presidente-colômbiano-Gustavo-Petro">
+</div>
+  <div class="card-description">
+    <p class="text-title">Gustavo Petro (Colômbia)</p>
+    <p class="text-body">Trouxe a perspectiva de países com grandes áreas florestais, defendendo mecanismos de preservação e apoio financeiro internacional robusto. Sua presença reforçou a importância da equidade climática e do fortalecimento de políticas socioambientais na região andina.</p>
+  </div>
+</div>
+
+<div class="cardrep">
+<div class="card-image">
+  <img src="img/FelixTshisekedi.jpg" Style="width: 350px;" alt="Presidente-congolês-Félix-Tshisekedi">
+</div>
+  <div class="card-description">
+    <p class="text-title">Félix Tshisekedi (R.D.C.)</p>
+    <p class="text-body">Representou uma das maiores nações florestais da África, destacando a relevância ambiental da Bacia do Congo no equilíbrio climático global. Defendeu maior apoio técnico e financeiro a países vulneráveis, além da valorização dos recursos naturais tropicais.</p>
+  </div>
+</div>
+
+<div class="cardrep">
+<div class="card-image">
+  <img src="img/AlexanderStubb.jpg" Style="width: 350px;" alt="Presidente-finlandês-Alexander-Stubb">
+</div>
+  <div class="card-description">
+    <p class="text-title">Alexander Stubb (Finlândia)</p>
+    <p class="text-body">Líder europeu comprometido com inovação e energia limpa, contribuindo com visões técnicas para acelerar a descarbonização mundial. Sua atuação reforçou a importância da tecnologia e da cooperação internacional na mitigação das mudanças climáticas.</p>
+  </div>
+</div>
+  </div>
+
+  <div id="discussoes"></div>
+  <h1 style="margin-top: 100px; margin-bottom: 50px;">PRINCIPAIS PONTOS ABORDADOS</h1>
+ 
+  <div class="row row-cols-1 row-cols-md-2 g-4">
+  <div class="col">
+    <div class="card">
+      <img src="img/Card1.webp" class="card-img-top" alt="Terra-e-suas-estações">
+      <div class="card-body">
+        <h5 class="card-title">Financiamento, Transição e Adaptação Climática:</h5>
+        <br>
+        <p class="card-text">A discussão sobre como financiar a transição para uma economia de baixo carbono e ajudar países — especialmente em desenvolvimento — a se adaptarem aos impactos das mudanças climáticas é central.</p>
+        <!-- From Uiverse.io by TISEPSE --> 
+        <a href="https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2025-11/cop30-financiamento-transicao-e-adaptacao-sao-centro-das-negociacoes?utm_source=chatgpt.com"> <button class="btn2">
+          <span class="spn2">Saiba Mais</span>
+        </button> </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card">
+      <img src="img/Card2.jpg" class="card-img-top" alt="Pessoa-correndo-na-natureza">
+      <div class="card-body">
+        <h5 class="card-title">Saúde e Clima: Integrar Saúde Pública e Mudanças Climáticas:</h5>
+        <br>
+        <p class="card-text">Pela primeira vez o tema da saúde ganhou peso central na conferência: o Ministério da Saúde liderou debates sobre a relação entre clima e saúde, resilência do sistema de saúde e vulnerabilidade de populações.</p>
+        <a href="https://www.gov.br/saude/pt-br/assuntos/noticias/2025/novembro/brasil-lidera-debate-sobre-saude-e-mudancas-climaticas-na-cop30-em-belem?utm_source=chatgpt.com"> <button class="btn2">
+          <span class="spn2">Saiba Mais</span>
+        </button> </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card">
+      <img src="img/Card3.png" class="card-img-top" alt="Cidade-arborizada-com-prédios">
+      <div class="card-body">
+        <h5 class="card-title">Inovação, Adaptação Urbana e Infraestrutura Climática Para Cidades:</h5>
+        <br>
+        <p class="card-text">O evento incluiu anúncios de políticas para adaptar cidades aos impactos climáticos — como saneamento, resíduos e infraestrutura urbana — por meio do SINIDU+Clima, sistema de informações e planejamento urbano com foco climático.</p>
+        <a href="https://www.gov.br/cidades/pt-br/assuntos/noticias-1/noticia-mcid-n-1721?utm_source=chatgpt.com"> <button class="btn2">
+          <span class="spn2">Saiba Mais</span>
+        </button> </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card">
+      <img src="img/Card4.jpg" class="card-img-top" alt="Geleira-quebrando">
+      <div class="card-body">
+        <h5 class="card-title">Compromisso Global de Resfriamento e Combate ao Calor Extremo:</h5>
+        <br>
+        <p class="card-text">A COP30 colocou o calor extremo como foco: lançando o Global Cooling Pledge, com meta de reduzir emissões ligadas ao “resfriamento do planeta” e adotar medidas para enfrentar eventos de calor extremo, incentivando tecnologias mais eficientes e estratégias para proteção das populações vulneráveis.</p>
+        <a href="https://www.gov.br/mma/pt-br/noticias/brasil-lidera-compromisso-global-de-resfriamento-e-lanca-roteiro-para-combater-o-calor-extremo-no-mundo?utm_source=chatgpt.com"> <button class="btn2">
+          <span class="spn2">Saiba Mais</span>
+        </button> </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card">
+      <img src="img/Card5.jpg" class="card-img-top" alt="Fake-news">
+      <div class="card-body">
+        <h5 class="card-title">Transparência, Ciência e Combate à Desinformação Climática:</h5>
+        <br>
+        <p class="card-text">A COP30 deu grande destaque ao enfrentamento da desinformação ambiental, reconhecendo que fake news prejudicam políticas públicas e atrasam metas climáticas. O Brasil lançou a Iniciativa Global para Integridade da Informação Climática, que reúne governos, pesquisadores e imprensa para garantir dados confiáveis, fortalecer a comunicação baseada em ciência e aumentar a transparência das ações climáticas.</p>
+        <a href="https://cop30.br/pt-br/noticias-da-cop30/boletim-cop30/na-cop-da-verdade-brasil-lanca-iniciativa-global-contra-a-desinformacao-climatica?utm_source=chatgpt.com"> <button class="btn2">
+          <span class="spn2">Saiba Mais</span>
+        </button> </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card">
+      <img src="img/Card6.jpg" class="card-img-top" alt="Povos-originários">
+      <div class="card-body">
+        <h5 class="card-title" style="margin-bottom: 13px;">Inclusão Social, Justiça Climática e Valorização de Povos Tradicionais:</h5>
+        <br>
+        <p class="card-text">A COP30 reforçou que comunidades vulneráveis são mais afetadas pela crise ambiental, destacando necessidade de políticas com equidade. O Pacote de Belém consolidou compromissos sobre direitos humanos, participação indígena, igualdade de gênero e proteção territorial, buscando assegurar que a transição climática seja justa e inclua o protagonismo de povos tradicionais.</p>
+        <a href="https://www.gov.br/secom/pt-br/assuntos/noticias/2025/11/cop30-e-encerrada-com-o-pacote-de-belem-aprovado-por-195-paises?utm_source=chatgpt.com">  <button class="btn2">
+          <span class="spn2">Saiba Mais</span>
+        </button> </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <footer>
+        <a href="https://cop30.br/pt-br/sobre-a-cop30"><p>Mais Sobre a COP30</p></a>
+
+        <br>
+
+        <p>Registre-se:</p>
+        <!-- From Uiverse.io by andrew-demchenk0 --> 
+<section class="section_form">
+  <form id="consultation-form" class="feed-form" action="#">
+    <input required="" placeholder="Seu Nome" type="text"
+    id="nome">
+    
+    <select id="uf" name="uf">
+      <option value="">Selecione Sua UF</option>
+      <option value="AC">Acre</option>
+      <option value="AL">Alagoas</option>
+      <option value="AP">Amapá</option>
+      <option value="AM">Amazonas</option>
+      <option value="BA">Bahia</option>
+      <option value="CE">Ceará</option>
+      <option value="DF">Distrito Federal</option>
+      <option value="ES">Espírito Santo</option>
+      <option value="GO">Goiás</option>
+      <option value="MA">Maranhão</option>
+      <option value="MT">Mato Grosso</option>
+      <option value="MS">Mato Grosso do Sul</option>
+      <option value="MG">Minas Gerais</option>
+      <option value="PA">Pará</option>
+      <option value="PB">Paraíba</option>
+      <option value="PR">Paraná</option>
+      <option value="PE">Pernambuco</option>
+      <option value="PI">Piauí</option>
+      <option value="RJ">Rio de Janeiro</option>
+      <option value="RN">Rio Grande do Norte</option>
+      <option value="RS">Rio Grande do Sul</option>
+      <option value="RO">Rondônia</option>
+      <option value="RR">Roraima</option>
+      <option value="SC">Santa Catarina</option>
+      <option value="SP">São Paulo</option>
+      <option value="SE">Sergipe</option>
+      <option value="TO">Tocantins</option>
+    </select>
+
+    <input required="" placeholder="Seu E-Mail" type="email" id="email">
+</section>
+
+<br>
+
+<!-- From Uiverse.io by vishnupprajapat --> 
+<div class="checkbox-wrapper-46">
+  <input required="" type="checkbox" id="cbx-46" class="inp-cbx" />
+  <label for="cbx-46" class="cbx"
+    ><span>
+      <svg viewBox="0 0 12 10" height="10px" width="12px">
+        <polyline points="1.5 6 4.5 9 10.5 1"></polyline></svg></span
+    ><span>Li e Estou de Acordo Com Os Termos Presentes na <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm">LGPD</a> Brasileira</span>
+  </label>
+</div>
+
+<br>
+
+<button class="button_submit" onclick="registrar()">Realizar Registro</button>
+  </form>
+        
+        <br><br><br>
+  
+        <p>© InfoCOP30 2025. Todos os direitos reservados.</p>
+
+        <br>
+
+<!-- From Uiverse.io by MarcLazz --> 
+<div class="button-container">
+  <button class="button flex-center">
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      width="22px"
+      class="btn-svg"
+      viewBox="0 0 24 24"
+    >
+      <g stroke-width="0" id="SVGRepo_bgCarrier"></g>
+      <g
+        stroke-linejoin="round"
+        stroke-linecap="round"
+        id="SVGRepo_tracerCarrier"
+      ></g>
+      <g id="SVGRepo_iconCarrier">
+        <path
+          fill="#fff"
+          d="M12 18C15.3137 18 18 15.3137 18 12C18 8.68629 15.3137 6 12 6C8.68629 6 6 8.68629 6 12C6 15.3137 8.68629 18 12 18ZM12 16C14.2091 16 16 14.2091 16 12C16 9.79086 14.2091 8 12 8C9.79086 8 8 9.79086 8 12C8 14.2091 9.79086 16 12 16Z"
+          clip-rule="evenodd"
+          fill-rule="evenodd"
+        ></path>
+        <path
+          fill="#fff"
+          d="M18 5C17.4477 5 17 5.44772 17 6C17 6.55228 17.4477 7 18 7C18.5523 7 19 6.55228 19 6C19 5.44772 18.5523 5 18 5Z"
+        ></path>
+        <a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwjvqpXt3qeRAxXQLLkGHT55KtMQFnoECCMQAQ&url=https%3A%2F%2Fwww.instagram.com%2Fgovbr%2F&usg=AOvVaw2PnPstX-Rt2Zm-LrKzJyW5&opi=89978449"> <path
+          fill="#fff"
+          d="M1.65396 4.27606C1 5.55953 1 7.23969 1 10.6V13.4C1 16.7603 1 18.4405 1.65396 19.7239C2.2292 20.8529 3.14708 21.7708 4.27606 22.346C5.55953 23 7.23969 23 10.6 23H13.4C16.7603 23 18.4405 23 19.7239 22.346C20.8529 21.7708 21.7708 20.8529 22.346 19.7239C23 18.4405 23 16.7603 23 13.4V10.6C23 7.23969 23 5.55953 22.346 4.27606C21.7708 3.14708 20.8529 2.2292 19.7239 1.65396C18.4405 1 16.7603 1 13.4 1H10.6C7.23969 1 5.55953 1 4.27606 1.65396C3.14708 2.2292 2.2292 3.14708 1.65396 4.27606ZM13.4 3H10.6C8.88684 3 7.72225 3.00156 6.82208 3.0751C5.94524 3.14674 5.49684 3.27659 5.18404 3.43597C4.43139 3.81947 3.81947 4.43139 3.43597 5.18404C3.27659 5.49684 3.14674 5.94524 3.0751 6.82208C3.00156 7.72225 3 8.88684 3 10.6V13.4C3 15.1132 3.00156 16.2777 3.0751 17.1779C3.14674 18.0548 3.27659 18.5032 3.43597 18.816C3.81947 19.5686 4.43139 20.1805 5.18404 20.564C5.49684 20.7234 5.94524 20.8533 6.82208 20.9249C7.72225 20.9984 8.88684 21 10.6 21H13.4C15.1132 21 16.2777 20.9984 17.1779 20.9249C18.0548 20.8533 18.5032 20.7234 18.816 20.564C19.5686 20.1805 20.1805 19.5686 20.564 18.816C20.7234 18.5032 20.8533 18.0548 20.9249 17.1779C20.9984 16.2777 21 15.1132 21 13.4V10.6C21 8.88684 20.9984 7.72225 20.9249 6.82208C20.8533 5.94524 20.7234 5.49684 20.564 5.18404C20.1805 4.43139 19.5686 3.81947 18.816 3.43597C18.5032 3.27659 18.0548 3.14674 17.1779 3.0751C16.2777 3.00156 15.1132 3 13.4 3Z"
+          clip-rule="evenodd"
+          fill-rule="evenodd"
+        ></path> </a>
+      </g>
+    </svg>
+  </button>
+  <button class="button flex-center">
+    <svg
+      viewBox="0 -2 20 20"
+      width="22px"
+      class="btn-svg"
+      version="1.1"
+      xmlns="http://www.w3.org/2000/svg"
+      xmlns:xlink="http://www.w3.org/1999/xlink"
+      fill="#fff"
+    >
+      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+      <g
+        id="SVGRepo_tracerCarrier"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      ></g>
+      <g id="SVGRepo_iconCarrier">
+        <title>twitter [#154]</title>
+        <desc>Created with Sketch.</desc>
+        <defs></defs>
+        <g
+          id="Page-1"
+          stroke="none"
+          stroke-width="1"
+          fill="none"
+          fill-rule="evenodd"
+        >
+          <g
+            id="Dribbble-Light-Preview"
+            transform="translate(-60.000000, -7521.000000)"
+            fill="#fff"
+          >
+            <g id="icons" transform="translate(56.000000, 160.000000)">
+              <a href="https://x.com/govbr"> <path
+                d="M10.29,7377 C17.837,7377 21.965,7370.84365 21.965,7365.50546 C21.965,7365.33021 21.965,7365.15595 21.953,7364.98267 C22.756,7364.41163 23.449,7363.70276 24,7362.8915 C23.252,7363.21837 22.457,7363.433 21.644,7363.52751 C22.5,7363.02244 23.141,7362.2289 23.448,7361.2926 C22.642,7361.76321 21.761,7362.095 20.842,7362.27321 C19.288,7360.64674 16.689,7360.56798 15.036,7362.09796 C13.971,7363.08447 13.518,7364.55538 13.849,7365.95835 C10.55,7365.79492 7.476,7364.261 5.392,7361.73762 C4.303,7363.58363 4.86,7365.94457 6.663,7367.12996 C6.01,7367.11125 5.371,7366.93797 4.8,7366.62489 L4.8,7366.67608 C4.801,7368.5989 6.178,7370.2549 8.092,7370.63591 C7.488,7370.79836 6.854,7370.82199 6.24,7370.70483 C6.777,7372.35099 8.318,7373.47829 10.073,7373.51078 C8.62,7374.63513 6.825,7375.24554 4.977,7375.24358 C4.651,7375.24259 4.325,7375.22388 4,7375.18549 C5.877,7376.37088 8.06,7377 10.29,7376.99705"
+                id="twitter-[#154]"
+              ></path> </a>
+            </g>
+          </g>
+        </g>
+      </g>
+    </svg>
+  </button>
+  <button class="button flex-center">
+    <svg
+      viewBox="0 -3 20 20"
+      width="22px"
+      class="btn-svg"
+      version="1.1"
+      xmlns="http://www.w3.org/2000/svg"
+      xmlns:xlink="http://www.w3.org/1999/xlink"
+      fill="#fff"
+      stroke="#fff"
+    >
+      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+      <g
+        id="SVGRepo_tracerCarrier"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      ></g>
+      <g id="SVGRepo_iconCarrier">
+        <title>youtube [#fff168]</title>
+        <desc>Created with Sketch.</desc>
+        <defs></defs>
+        <g
+          id="Page-1"
+          stroke="none"
+          stroke-width="1"
+          fill="none"
+          fill-rule="evenodd"
+        >
+          <g
+            id="Dribbble-Light-Preview"
+            transform="translate(-300.000000, -7442.000000)"
+            fill="#fff"
+          >
+            <g id="icons" transform="translate(56.000000, 160.000000)">
+              <a href="https://www.youtube.com/@canalgov"> <path
+                d="M251.988432,7291.58588 L251.988432,7285.97425 C253.980638,7286.91168 255.523602,7287.8172 257.348463,7288.79353 C255.843351,7289.62824 253.980638,7290.56468 251.988432,7291.58588 M263.090998,7283.18289 C262.747343,7282.73013 262.161634,7282.37809 261.538073,7282.26141 C259.705243,7281.91336 248.270974,7281.91237 246.439141,7282.26141 C245.939097,7282.35515 245.493839,7282.58153 245.111335,7282.93357 C243.49964,7284.42947 244.004664,7292.45151 244.393145,7293.75096 C244.556505,7294.31342 244.767679,7294.71931 245.033639,7294.98558 C245.376298,7295.33761 245.845463,7295.57995 246.384355,7295.68865 C247.893451,7296.0008 255.668037,7296.17532 261.506198,7295.73552 C262.044094,7295.64178 262.520231,7295.39147 262.895762,7295.02447 C264.385932,7293.53455 264.28433,7285.06174 263.090998,7283.18289"
+                id="youtube-[#fff168]"
+              ></path> </a>
+            </g>
+          </g>
+        </g>
+      </g>
+    </svg>
+  </button>
+  <button class="button flex-center">
+    <svg
+      stroke="#fff"
+      fill="#fff"
+      xmlns:xlink="http://www.w3.org/1999/xlink"
+      xmlns="http://www.w3.org/2000/svg"
+      version="1.1"
+      class="btn-svg"
+      width="22px"
+      viewBox="0 0 20 20"
+    >
+      <g stroke-width="0" id="SVGRepo_bgCarrier"></g>
+      <g
+        stroke-linejoin="round"
+        stroke-linecap="round"
+        id="SVGRepo_tracerCarrier"
+      ></g>
+      <g id="SVGRepo_iconCarrier">
+        <title>github [#fff142]</title>
+        <desc>Created with Sketch.</desc>
+        <defs></defs>
+        <g
+          fill-rule="evenodd"
+          fill="none"
+          stroke-width="1"
+          stroke="none"
+          id="Page-1"
+        >
+          <g
+            fill="#fff"
+            transform="translate(-140.000000, -7559.000000)"
+            id="Dribbble-Light-Preview"
+          >
+            <g transform="translate(56.000000, 160.000000)" id="icons">
+              <a href="https://github.com/PiettroXavier"> <path
+                id="github-[#fff142]"
+                d="M94,7399 C99.523,7399 104,7403.59 104,7409.253 C104,7413.782 101.138,7417.624 97.167,7418.981 C96.66,7419.082 96.48,7418.762 96.48,7418.489 C96.48,7418.151 96.492,7417.047 96.492,7415.675 C96.492,7414.719 96.172,7414.095 95.813,7413.777 C98.04,7413.523 100.38,7412.656 100.38,7408.718 C100.38,7407.598 99.992,7406.684 99.35,7405.966 C99.454,7405.707 99.797,7404.664 99.252,7403.252 C99.252,7403.252 98.414,7402.977 96.505,7404.303 C95.706,7404.076 94.85,7403.962 94,7403.958 C93.15,7403.962 92.295,7404.076 91.497,7404.303 C89.586,7402.977 88.746,7403.252 88.746,7403.252 C88.203,7404.664 88.546,7405.707 88.649,7405.966 C88.01,7406.684 87.619,7407.598 87.619,7408.718 C87.619,7412.646 89.954,7413.526 92.175,7413.785 C91.889,7414.041 91.63,7414.493 91.54,7415.156 C90.97,7415.418 89.522,7415.871 88.63,7414.304 C88.63,7414.304 88.101,7413.319 87.097,7413.247 C87.097,7413.247 86.122,7413.234 87.029,7413.87 C87.029,7413.87 87.684,7414.185 88.139,7415.37 C88.139,7415.37 88.726,7417.2 91.508,7416.58 C91.513,7417.437 91.522,7418.245 91.522,7418.489 C91.522,7418.76 91.338,7419.077 90.839,7418.982 C86.865,7417.627 84,7413.783 84,7409.253 C84,7403.59 88.478,7399 94,7399"
+              ></path> </a>
+            </g>
+          </g>
+        </g>
+      </g>
+    </svg>
+  </button>
+</div>
+<br>
+</footer>
+
+<!-- VLibras -->
+<div vw class="enabled">
+  <div vw-access-button class="active"></div>
+  <div vw-plugin-wrapper>
+    <div class="vw-plugin-top-wrapper"></div>
+  </div>
+</div>
+
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+  new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

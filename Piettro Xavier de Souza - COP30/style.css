@@ -1,0 +1,699 @@
+.space-grotesk {
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+
+/*Modo Claro*/
+
+footer{
+    position: static;
+    bottom: 0;
+    width: 100%;
+    height: 70px;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    font-weight: bolder;
+    margin-top: 100px;
+
+    transition: all 0.3s ease;
+}
+
+.navbar{
+  width: 140%;
+  place-self: center;
+
+  transition: all 0.3s ease;
+}
+
+body {
+  font-family: "Space Grotesk", sans-serif;
+  padding-left: 15%;
+  padding-right: 15%;
+
+  transition: all 0.3s ease;
+
+}
+
+p{
+  color: #222222;
+  text-align: justify;
+
+  transition: all 0.3s ease;
+}
+
+footer p{
+  text-align: center;
+
+  transition: all 0.3s ease;
+}
+
+footer a{
+  text-decoration: underline color(srgb 0 0 0);
+
+  transition: all 0.3s ease;
+}
+
+.card-body{
+transition: all 0.3s ease;
+}
+
+h5{
+transition: all 0.3s ease;
+}
+
+a{
+  color: #121212;
+}
+
+/*Modo Escuro*/
+
+body.dark footer{
+    position: static;
+    bottom: 0;
+    width: 100%;
+    height: 70px;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    font-weight: bolder;
+    margin-top: 100px;
+    background-color: #121212;
+    color: #e5e5e5 !important;
+
+    transition: all 0.3s ease;
+}
+
+
+body.dark .navbar,
+body.dark .navbar.navbar-expand-lg {
+  width: 140%;
+  place-self: center;
+  background-color: #121212 !important;
+  color: #e5e5e5 !important;
+
+  transition: all 0.3s ease;
+}
+
+body.dark .navbar .navbar-brand,
+body.dark .navbar .nav-link,
+body.dark .navbar .navbar-text {
+    color: #e5e5e5 !important;
+
+    transition: all 0.3s ease;
+}
+
+body.dark .navbar .nav-link:hover {
+    color: #d6d6d6 !important;
+
+    transition: all 0.3s ease;
+}
+
+body.dark{
+  font-family: "Space Grotesk", sans-serif;
+  background-color: #121212;
+  color: #e5e5e5;
+
+  transition: all 0.3s ease;
+}
+
+body.dark p{
+  color: #e5e5e5;
+  text-align: justify;
+
+  transition: all 0.3s ease;
+}
+
+body.dark footer p{
+  text-align: center;
+
+  transition: all 0.3s ease;
+}
+
+body.dark footer a{
+  text-decoration: underline color(srgb 255 255 255);
+
+  transition: all 0.3s ease;
+}
+
+body.dark .card-body{
+  background-color: #121212;
+
+  transition: all 0.3s ease;
+}
+
+body.dark h5{
+  color: #f2f2f2 !important;
+
+  transition: all 0.3s ease;
+}
+
+body.dark a{
+  color: #e5e5e5 !important;
+}
+
+
+/* From Uiverse.io by Galahhad */ 
+.theme-popup {
+  --total_text_color: #e0e0e0;
+  --total_font_family: Menlo, Roboto Mono, monospace;
+  /* button */
+  --btn_bg: #2a2a2a;
+  --btn_padding: 0.5em;
+  --btn_height: 2em;
+  --btn_border_radius: 0.3125em;
+  --btn_outline_width: 0.0625em;
+  --btn_outline_color: #b0b0b0;
+  --btn_outline_offset: 0.0625em;
+  --btn_gap: 0.3125em;
+  /* list */
+  --list_padding: 0.5em;
+  --list_bg: var(--btn_bg);
+  --list_border_radius: var(--btn_border_radius);
+  --list_gap: 0.1875em;
+  --list_btn_hover_bg: #3d3d3d;
+  --list_btn_active: #7a7a7a70;
+  --list_btn_border_radius: 0.25em;
+  --list_btn_padding: 0.35em 1em;
+  --list_btn_gap: 0.4375em;
+  --list_btn_outline_width: 0.0625em;
+  --list_btn_outline_color: rgb(190, 190, 190);
+  --list_offset: 0.35em;
+  --list_btn_font_size: 14px;
+  --list_position_left: 0;
+  --list_position_right: unset;
+  right: 50px;
+}
+
+.theme-popup__button .theme-popup__icons svg,
+#light,
+#dark, 
+#default, 
+#checkbox,
+.theme-popup__list-container {
+  display: none;
+}
+
+.theme-popup {
+  color: var(--total_text_color);
+  font-family: var(--total_font_family);
+  position: relative;
+  user-select: none;
+}
+
+.theme-popup__list-container {
+  position: absolute;
+  left: var(--list_position_left);
+  right: var(--list_position_right);
+  top: calc(var(--btn_height) + var(--list_offset));
+}
+
+.theme-popup__icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+}
+
+.theme-popup__button {
+  line-height: var(--btn_height);
+  background-color: var(--btn_bg);
+  padding: 0 var(--btn_padding);
+  display: inline-flex;
+  align-items: center;
+  column-gap: var(--btn_gap);
+  border-radius: var(--btn_border_radius);
+  border: none;
+  color: inherit;
+  font-family: inherit;
+  outline: none;
+  font-weight: bold;
+}
+
+.theme-popup__list {
+  margin-left: -26px;
+  list-style-type: none;
+  padding: var(--list_padding);
+  border-radius: var(--list_border_radius);
+  background-color: var(--list_bg);
+  display: flex;
+  flex-direction: column;
+  row-gap: var(--list_gap);
+}
+
+.theme-popup__list label {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  column-gap: var(--list_btn_gap);
+  padding: var(--list_btn_padding);
+  border-radius: var(--list_btn_border_radius);
+  white-space: nowrap;
+}
+
+.theme-popup__list label span {
+  font-size: var(--list_btn_font_size);
+}
+
+/* actions */
+
+#checkbox:checked~.theme-popup__button {
+  outline: var(--btn_outline_width) solid var(--btn_outline_color);
+  outline-offset: var(--btn_outline_offset);
+}
+
+#checkbox:checked~.theme-popup__list-container {
+  display: block;
+}
+
+.theme-popup__list label:hover,
+.theme-popup__button:hover,
+#checkbox:checked~.theme-popup__button {
+  background-color: var(--list_btn_hover_bg);
+}
+
+#default:checked~.theme-popup__list-container label[for="default"],
+#light:checked~.theme-popup__list-container label[for="light"],
+#dark:checked~.theme-popup__list-container label[for="dark"] {
+  background-color: var(--list_btn_active);
+  outline: var(--list_btn_outline_width) solid var(--list_btn_outline_color);
+}
+
+#default:checked~label svg.default,
+#light:checked~label svg.sun,
+#dark:checked~label svg.moon {
+  display: block;
+}
+
+
+/* From Uiverse.io by alexruix */
+
+/*Modo Claro*/
+
+.cardrep {
+  height: 454px;
+  width: 350px;
+  position: relative;
+  transition: all 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
+  border-radius: .25rem;
+  overflow: hidden;
+  border: solid 1px #d0d0d0;
+}
+
+.card-description {
+  display: flex;
+  position: absolute;
+  gap: .5em;
+  flex-direction: column;
+  background-color: #f2f2f2;
+  color: #222222;
+  height: 60%;
+  bottom: 0;
+  border-radius: .25rem;
+  transition: all 1s cubic-bezier(0.645, 0.045, 0.355, 1);
+  padding: 1rem;
+  transform: translateY(100%);
+}
+
+.text-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+/*Modo Escuro*/
+
+body.dark .cardrep {
+  height: 454px;
+  width: 350px;
+  position: relative;
+  transition: all 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
+  border-radius: .25rem;
+  overflow: hidden;
+  border: solid 1px #4a4a4a;
+}
+
+body.dark .card-description {
+  display: flex;
+  position: absolute;
+  gap: .5em;
+  flex-direction: column;
+  background-color: #1a1a1a;
+  color: #e5e5e5 !important;
+  height: 60%;
+  bottom: 0;
+  border-radius: .25rem;
+  transition: all 1s cubic-bezier(0.645, 0.045, 0.355, 1);
+  padding: 1rem;
+  transform: translateY(100%);
+}
+
+body.dark .text-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  padding-left: 5px;
+  padding-right: 5px;
+  color: #fafafa;
+}
+
+/*Image*/
+.card-image {
+  height: 10%;
+  width: 10%;
+  position: absolute;
+  transition: all 1s cubic-bezier(0.645, 0.045, 0.355, 1);
+  background: linear-gradient(to top, #0a3394, #4286f4);
+}
+
+.text-body {
+  font-size: 1.028rem;
+  line-height: 130%;
+  text-align: justify;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+/* Hover states */
+.cardrep:hover .card-description {
+  transform: translateY(0%);
+}
+
+.representantes {
+  margin-top: 100px;
+  place-content: center;
+  display: grid;
+  grid-template-columns: repeat(3, 300px);
+  gap: 180px;
+  row-gap: 50px;
+  margin-left: -4%;
+}
+
+h1{
+  text-align: center;
+  font-size: 2.5rem;
+  margin-top: 50px;
+  margin-bottom: -50px;
+}
+
+/* From Uiverse.io by MarcLazz */ 
+.button {
+  cursor: pointer;
+  text-decoration: none;
+  color: #f2f2f2;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #303136;
+  border: 2px solid #303136;
+  transition: all 0.45s;
+}
+
+.button:hover {
+  transform: rotate(360deg);
+  transform-origin: center center;
+  background-color: #f2f2f2;
+  color: #2d2e32;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.button:hover .btn-svg {
+  filter: invert(100%) sepia(100%) saturate(0%) hue-rotate(305deg)
+    brightness(103%) contrast(103%);
+}
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* From Uiverse.io by TISEPSE */
+
+/*Modo Claro*/
+
+.btn2 {
+  width: 100%;
+  position: relative;
+  display: inline-block;
+  padding: 15px 30px;
+  border: 2px solid #fff;
+  text-transform: uppercase;
+  color: #111111;
+  text-decoration: black;
+  font-weight: 600;
+  font-size: 20px;
+  transition: 0.3s;
+  background-color: transparent;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.btn2::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  width: calc(100% + 6px);
+  height: calc(100% + 2px);
+  background-color: #fff;
+  transition: 0.3s ease-out;
+  transform: scaleY(1);
+
+  transition: all 0.3s ease;
+}
+
+.btn2::after {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  width: calc(100% + 4px);
+  height: calc(100% - 50px);
+  background-color: #fff;
+  transition: 0.3s ease-out;
+  transform: scaleY(1);
+
+  transition: all 0.3s ease;
+}
+
+.btn2:hover {
+  border: 2px solid #111111;
+}
+
+/*Modo Escuro*/
+
+body.dark .btn2 {
+  width: 100%;
+  position: relative;
+  display: inline-block;
+  padding: 15px 30px;
+  border: 2px solid #121212;
+  text-transform: uppercase;
+  color: #f2f2f2;
+  text-decoration: rgb(255, 255, 255);
+  font-weight: 600;
+  font-size: 20px;
+  transition: 0.3s;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+body.dark .btn2::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  width: calc(100% + 6px);
+  height: calc(100% + 2px);
+  background-color: #121212;
+  transition: 0.3s ease-out;
+  transform: scaleY(1);
+
+  transition: all 0.3s ease;
+}
+
+body.dark .btn2::after {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  width: calc(100% + 4px);
+  height: calc(100% - 50px);
+  background-color: #121212;
+  transition: 0.3s ease-out;
+  transform: scaleY(1);
+
+  transition: all 0.3s ease;
+}
+
+body.dark .btn2:hover {
+  border: 2px solid #e5e5e5;
+}
+
+/**/
+.btn2:hover::before,
+body.dark .btn2:hover::before {
+  transform: translateY(-25px);
+  height: 0;
+}
+
+.btn2:hover::after,
+body.dark .btn2:hover::after {
+  transform: scaleX(0);
+  transition-delay: 0.15s;
+}
+
+.btn2 .spn2 {
+  position: relative;
+  z-index: 3;
+  text-decoration: none;
+  border: none;
+  background-color: transparent;
+}
+
+
+/* From Uiverse.io by andrew-demchenk0 */ 
+.feed-form {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  
+}
+
+.feed-form input {
+  height: 54px;
+  border-radius: 5px;
+  background: white;
+  margin-bottom: 15px;
+  border: none;
+  padding: 0 20px;
+  font-weight: 300;
+  font-size: 14px;
+  color: #4B4B4B;
+  border: inset 2px;
+  width: 100%;
+}
+
+.button_submit:hover, .feed-form input:hover {
+  transform: scale(1.009);
+  box-shadow: 0px 0px 3px 0px #212529;
+}
+
+.button_submit {
+  width: 100%;
+  height: 54px;
+  font-size: 14px;
+  color: white;
+  background: green;
+  border-radius: 5px;
+  border: none;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+select{
+    height: 54px;
+  border-radius: 5px;
+  background: white;
+  margin-bottom: 15px;
+  border: none;
+  padding: 0 20px;
+  font-weight: 300;
+  font-size: 14px;
+  color: #4B4B4B;
+  border: inset 2px;
+}
+
+
+/* From Uiverse.io by vishnupprajapat */ 
+.checkbox-wrapper-46 input[type="checkbox"] {
+  display: none;
+  visibility: hidden;
+}
+
+.checkbox-wrapper-46 .cbx {
+  margin: auto;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: pointer;
+}
+.checkbox-wrapper-46 .cbx span {
+  display: inline-block;
+  vertical-align: middle;
+  transform: translate3d(0, 0, 0);
+}
+.checkbox-wrapper-46 .cbx span:first-child {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  border-radius: 3px;
+  transform: scale(1);
+  vertical-align: middle;
+  border: 1px solid #9098a9;
+  transition: all 0.2s ease;
+}
+.checkbox-wrapper-46 .cbx span:first-child svg {
+  position: absolute;
+  top: 3px;
+  left: 2px;
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 16px;
+  stroke-dashoffset: 16px;
+  transition: all 0.3s ease;
+  transition-delay: 0.1s;
+  transform: translate3d(0, 0, 0);
+}
+.checkbox-wrapper-46 .cbx span:first-child:before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background: #506eec;
+  display: block;
+  transform: scale(0);
+  opacity: 1;
+  border-radius: 50%;
+}
+.checkbox-wrapper-46 .cbx span:last-child {
+  padding-left: 8px;
+}
+.checkbox-wrapper-46 .cbx:hover span:first-child {
+  border-color: #506eec;
+}
+
+.checkbox-wrapper-46 .inp-cbx:checked + .cbx span:first-child {
+  background: #506eec;
+  border-color: #506eec;
+  animation: wave-46 0.4s ease;
+}
+.checkbox-wrapper-46 .inp-cbx:checked + .cbx span:first-child svg {
+  stroke-dashoffset: 0;
+}
+.checkbox-wrapper-46 .inp-cbx:checked + .cbx span:first-child:before {
+  transform: scale(3.5);
+  opacity: 0;
+  transition: all 0.6s ease;
+}
+
+@keyframes wave-46 {
+  50% {
+    transform: scale(0.9);
+  }
+}
